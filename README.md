@@ -38,10 +38,3 @@ A valid OpenWeatherMap API key is required.
 ## Screenshots
 
 Screenshots to be added.
-
-## Known limitations
-
-- The existing OpenWeatherMap key is hardcoded in `weather_api.dart`. Rotate that key and move it to config before sharing or showcasing this repo. No key value is included in this README.
-- The city list is a hardcoded list of 25 US cities.
-- `fetchCities` exists in `weather_api.dart`, but no use of it from `main.dart` was verified.
-- The `lib/` folder has only 3 files.

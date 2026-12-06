@@ -1,16 +1,47 @@
-# weather_app
+# Weather_App
 
-A new Flutter project.
+A Flutter weather app.
 
-## Getting Started
+## What it does
 
-This project is a starting point for a Flutter application.
+Weather_App shows the weather for a city the user searches for. It has a city search box with suggestions, a loading state, an error dialog when a fetch fails, and a fade animation. The weather icon is chosen from the weather description.
 
-A few resources to get you started if this is your first Flutter project:
+The city suggestions are debounced by 300 ms and come from a hardcoded list of 25 US cities. Weather data comes from OpenWeatherMap (`/data/2.5`, metric units).
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Features
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- City search with debounced suggestions
+- Weather display with an icon based on the weather description
+- Loading state
+- Error dialog on fetch failure
+- Fade animation
+
+## Tech stack
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+
+- Flutter, Dart SDK `>=3.3.3 <4.0.0`
+- `http ^0.13.3`
+- `intl ^0.17.0`
+- `cupertino_icons`
+
+## How to run
+
+```bash
+flutter pub get
+flutter run
+```
+
+A valid OpenWeatherMap API key is required.
+
+## Screenshots
+
+Screenshots to be added.
+
+## Known limitations
+
+- The existing OpenWeatherMap key is hardcoded in `weather_api.dart`. Rotate that key and move it to config before sharing or showcasing this repo. No key value is included in this README.
+- The city list is a hardcoded list of 25 US cities.
+- `fetchCities` exists in `weather_api.dart`, but no use of it from `main.dart` was verified.
+- The `lib/` folder has only 3 files.
